@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tapix</title>
+    <link rel="icon" href="https://images.icon-icons.com/1091/PNG/512/click_78398.png" type="image/png">
+</head>
+<body>
+    <div class="wrapper">
+        <header>
+            <div class="header-title">
+                <a href="clicker-test.html">Tapix</a>
+                <img src="" alt="">
+            </div>
+            <hr>
+        </header>
+        <main>
+            <div class="title">Кликер тест <span id="time-span">1-60</span> сек</div>
+            <div class="range-div">
+                <input class="range-input" type="range" min="1" max="60" step="1">
+            </div>
+            <div class="lozung">Проверь свою скорость👇</div>
+            <div class="click-area">
+                <div class="left-area">
+                    <div class="click-object">
+                        Погнали
+                    </div>
+                </div>
+                <div class="right-area">
+                    <div class="stata">Статистика</div>
+                    <div class="reset-btn">Сбросить</div>
+                </div>
+            </div>
+        </main>
+        <footer>
+            <hr>
+            <div class="footer-text">
+                2026 © Tapix by Alexey Kolokoltsev
+            </div>
+        </footer>
+    </div>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+        }
+        body{
+            display:flex;
+            justify-content: center;
+            align-items: center;
+            height:100vh;
+            color:#343434;
+            font-family: Candara;
+            font-size:20px;
+        }
+        .wrapper{
+            min-width:1140px;
+        }
+        .header-title{
+            text-align: center;
+            font-size:100px;
+        }
+        .header-title a{
+            text-decoration: none;
+            color:#315a7c;
+            text-transform: uppercase;
+            transition: 0.3s;
+        }
+        .header-title a:hover{
+            color:#40729c;
+        }
+        .title{
+            font-size: 35px;
+        }
+        .range-input{
+            width:100%;
+            accent-color: rgb(161, 0, 0);
+        }
+        .lozung{
+            font-size: 25px;
+        }
+        .click-area{
+            display:flex;
+            justify-content: center;
+        }
+        .left-area{
+            width:60%;
+        }
+        .right-area{
+            border:solid;
+            width:40%;
+        }
+        .click-object{
+            height:200px;
+            background: linear-gradient(45deg,#20B2AA, #239690 );
+            border-radius: 25px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color:#fff;
+            cursor: pointer;
+            user-select: none;
+            text-shadow: 0 1px 10px #000;
+        }
+        .footer-text{
+            text-align: center;
+        }
+    </style>
+    
+</body>
+</html>
